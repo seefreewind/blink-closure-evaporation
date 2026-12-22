@@ -1,6 +1,6 @@
 # How blink closure and the spatial distribution of evaporation shape local tear film thinning
 
-Release v1.1.0 corresponds to supplementary file S1. This includes the baseline solver and data (https://doi.org/10.5281/zenodo.25483813) plus the paired simulations in results/amm. The additional experiments are supplied here separately from release 1.0.0.
+[Release v1.1.0](https://doi.org/10.5281/zenodo.25523107) corresponds to supplementary file S1. This includes the baseline solver and data (https://doi.org/10.5281/zenodo.25483813) plus the paired simulations in results/amm. The additional experiments are supplied here separately from release 1.0.0.
 
 ## Installation and verification
 
