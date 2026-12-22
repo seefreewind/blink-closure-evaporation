@@ -1,0 +1,1 @@
+hold t=1.549104729979641, failed dt=6.9158679e-11, 2 retries, last h=0.000373540056: Planar surface transport stalled after 2 updates, norm 2.55105e-08

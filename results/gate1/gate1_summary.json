@@ -1,0 +1,138 @@
+{
+  "Gate1A": {
+    "error": 0.0,
+    "balance": 2.220446049250313e-16,
+    "drift": 0.6,
+    "gcl": 4.3368086899420177e-16,
+    "final_drift": 2.220446049250313e-16,
+    "steps": 200,
+    "threshold": 1e-13,
+    "pass": true
+  },
+  "Gate1B": {
+    "runs": [
+      {
+        "N": 32,
+        "dt": 5e-05,
+        "t": 0.005,
+        "L2": 0.0007612655349514516,
+        "retries": 0,
+        "updates": 130,
+        "order": null
+      },
+      {
+        "N": 64,
+        "dt": 5e-05,
+        "t": 0.005,
+        "L2": 0.0001692584221194912,
+        "retries": 0,
+        "updates": 103,
+        "order": 2.169172141468006
+      },
+      {
+        "N": 128,
+        "dt": 5e-05,
+        "t": 0.005,
+        "L2": 3.3583787111491524e-05,
+        "retries": 0,
+        "updates": 101,
+        "order": 2.3333907909582243
+      },
+      {
+        "N": 256,
+        "dt": 5e-05,
+        "t": 0.005,
+        "L2": 7.169238213147072e-06,
+        "retries": 0,
+        "updates": 101,
+        "order": 2.2278731917810646
+      },
+      {
+        "N": 32,
+        "dt": 2.5e-05,
+        "t": 0.005,
+        "L2": 0.0007615171771991209,
+        "retries": 0,
+        "updates": 211,
+        "order": null
+      },
+      {
+        "N": 64,
+        "dt": 2.5e-05,
+        "t": 0.005,
+        "L2": 0.00016931850171984797,
+        "retries": 0,
+        "updates": 202,
+        "order": 2.169136951718989
+      },
+      {
+        "N": 128,
+        "dt": 2.5e-05,
+        "t": 0.005,
+        "L2": 3.3601788084805075e-05,
+        "retries": 0,
+        "updates": 201,
+        "order": 2.333129715879948
+      },
+      {
+        "N": 256,
+        "dt": 2.5e-05,
+        "t": 0.005,
+        "L2": 7.177590254382344e-06,
+        "retries": 0,
+        "updates": 201,
+        "order": 2.2269665348061842
+      }
+    ],
+    "threshold": 1.9,
+    "min_order": 2.169136951718989,
+    "pass": true
+  },
+  "Gate1C": {
+    "energy_tolerance": 1e-12,
+    "protected": {
+      "steps": 16,
+      "end": 1.6e-06,
+      "min_h": 0.008519522744776634,
+      "failures": 0,
+      "max_iterations": 2,
+      "mass_change": -0.004888506996424485
+    },
+    "baseline": {
+      "steps": 16,
+      "end": 1.6e-06,
+      "min_h": -0.0035180150669244514,
+      "failures": 0,
+      "max_iterations": 2,
+      "mass_change": -0.004888507098802841
+    },
+    "dissipative": {
+      "steps": 16,
+      "end": 1.6e-06,
+      "min_h": 0.05,
+      "failures": 0,
+      "max_iterations": 1,
+      "mass_change": 0.0,
+      "max_dE": -2.2370385958231376e-06,
+      "total_dE": -3.587944727115322e-05
+    },
+    "original": {
+      "steps": 16,
+      "end": 1.6e-06,
+      "min_h": 0.04999818291965622,
+      "failures": 0,
+      "max_iterations": 1,
+      "mass_change": 0.0,
+      "max_dE": 2.2603013713207165e-06,
+      "total_dE": 3.6074346629666465e-05
+    },
+    "pass": true
+  },
+  "numerical_pass": true,
+  "versions": {
+    "python": "3.14.8",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  }
+}

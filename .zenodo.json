@@ -1,0 +1,36 @@
+{
+  "title": "How blink closure and the spatial distribution of evaporation shape local tear film thinning — software and numerical data",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Xu, Sisi",
+      "affiliation": "The First Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, China"
+    },
+    {
+      "name": "Zhang, Yu",
+      "affiliation": "The Second Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, China"
+    },
+    {
+      "name": "Zeng, Tiantian",
+      "affiliation": "The First Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, China"
+    },
+    {
+      "name": "Liu, Jiechen",
+      "affiliation": "The First Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, China"
+    },
+    {
+      "name": "Qiu, Ling",
+      "affiliation": "The First Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, China"
+    }
+  ],
+  "description": "<p>Model and simulation data for paired comparisons of tear film thinning under fixed peak evaporation and fixed integrated loss. Includes 95 trajectories with repeated controls, four early terminations, central flux balances, refinement checks and scripts for seven figures and eight tables. The baseline solver and data are archived at https://doi.org/10.5281/zenodo.25483813.</p><p>The software uses the MIT License. Numerical outputs under results/ use CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).</p>",
+  "license": "MIT",
+  "keywords": [
+    "thin films",
+    "finite elements",
+    "moving meshes",
+    "tear film",
+    "evaporation"
+  ],
+  "version": "1.1.0"
+}
