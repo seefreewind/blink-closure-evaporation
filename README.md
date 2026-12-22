@@ -1,6 +1,6 @@
 # How blink closure and the spatial distribution of evaporation shape local tear film thinning
 
-Release v1.2.0 includes the full computational supplement. It extends [v1.1.0](https://doi.org/10.5281/zenodo.25523107) with matched-step comparisons, weaker evaporation, fast lid motion and a reversible exchange law. The original sealed failures are retained. The baseline solver and data are available at https://doi.org/10.5281/zenodo.25483813.
+[Release v1.2.0](https://doi.org/10.5281/zenodo.25525098) includes the full computational supplement. It extends [v1.1.0](https://doi.org/10.5281/zenodo.25523107) with matched-step comparisons, weaker evaporation, fast lid motion and a reversible exchange law. The original sealed failures are retained. The baseline solver and data are available at https://doi.org/10.5281/zenodo.25483813.
 
 ## Installation and verification
 
