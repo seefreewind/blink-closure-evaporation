@@ -18,7 +18,6 @@ authors:
   - family-names: "Qiu"
     given-names: "Ling"
     affiliation: "The First Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, China"
-version: "1.1.0"
+version: "1.2.0"
 repository-code: "https://github.com/seefreewind/blink-closure-evaporation"
 license: MIT
-doi: "10.5281/zenodo.25523107"

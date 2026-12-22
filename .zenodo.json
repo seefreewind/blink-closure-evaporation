@@ -23,7 +23,7 @@
       "affiliation": "The First Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, China"
     }
   ],
-  "description": "<p>Model and simulation data for paired comparisons of tear film thinning under fixed peak evaporation and fixed integrated loss. Includes 95 trajectories with repeated controls, four early terminations, central flux balances, refinement checks and scripts for seven figures and eight tables. The baseline solver and data are archived at https://doi.org/10.5281/zenodo.25483813.</p><p>The software uses the MIT License. Numerical outputs under results/ use CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).</p>",
+  "description": "<p>Model and simulation data for paired comparisons of tear film thinning under fixed peak evaporation and fixed integrated loss. Includes 95 trajectories with repeated controls, four early terminations, central flux balances, refinement checks and scripts for seven figures and ten tables. Version 1.2.0 adds matched-step refinements, control subtraction, weaker forcing, fast blink tests and 70 completed branches with prescribed lid exchange. Failed sealed calculations are included. The boundary exchange law is a sensitivity test without clinical calibration. The baseline solver and data are archived at https://doi.org/10.5281/zenodo.25483813.</p><p>The software uses the MIT License. Numerical outputs under results/ use CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).</p>",
   "license": "MIT",
   "keywords": [
     "thin films",
@@ -32,5 +32,5 @@
     "tear film",
     "evaporation"
   ],
-  "version": "1.1.0"
+  "version": "1.2.0"
 }

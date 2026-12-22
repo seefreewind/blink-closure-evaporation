@@ -27,12 +27,19 @@ def troughs(h, b):
     return vals
 
 
-def cycle(b, compute_cond=False, checkpoints=True):
+def cycle(b, compute_cond=False, checkpoints=True, *, arithmetic=None, exchange=0.0):
     grid = b.grid()
     s = grid.X[:, 1]
     h = 1 + (b.men - 1) * (s**20 + (1 - s) ** 20)
     p = np.zeros_like(h)
-    c = Params(A=b.A, precursor=0.05, pin=b.men, closed=True, tolerance=2e-9)
+    c = Params(
+        arithmetic=arithmetic,
+        A=b.A,
+        precursor=0.05,
+        pin=b.men,
+        closed=True,
+        tolerance=2e-9,
+    )
     t = 0.0
     x = b.nodes(grid.X, t)
     rows = []
@@ -69,6 +76,9 @@ def cycle(b, compute_cond=False, checkpoints=True):
                     if phase == "hold"
                     else np.zeros_like(h)
                 )
+                if exchange and phase != "hold":
+                    # Prescribed thickness times signed area swept at each lid.
+                    J = exchange * g.boundary / (g.dt * g.M.diagonal())
                 try:
                     u, v, it = step(h, p, g, c, -J, stats, compute_cond)
                     break
@@ -113,7 +123,7 @@ def cycle(b, compute_cond=False, checkpoints=True):
                     gcl=g.gcl,
                     mass0=mass0,
                     mass=mass,
-                    evaporated=loss,
+                    **({"net_export": loss} if exchange else {"evaporated": loss}),
                     relative_balance=abs(mass + loss - mass0) / mass0,
                     residual=abs(mass + loss - mass0),
                     minimum=h.min(),
