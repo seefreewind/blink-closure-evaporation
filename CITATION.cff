@@ -1,6 +1,6 @@
-cff-version: 1.2.0
+cff-version: 1.3.0
 message: "Please cite the archived release when using this software."
-title: "How blink closure and the spatial distribution of evaporation shape local tear film thinning — software and numerical data"
+title: "How vapor diffusion and lateral replenishment govern local tear film thinning after a blink — software and numerical data"
 type: software
 authors:
   - family-names: "Xu"
@@ -18,7 +18,6 @@ authors:
   - family-names: "Qiu"
     given-names: "Ling"
     affiliation: "The First Affiliated Hospital of Wenzhou Medical University, Wenzhou, Zhejiang, China"
-version: "1.2.0"
+version: "1.3.0"
 repository-code: "https://github.com/seefreewind/blink-closure-evaporation"
 license: MIT
-doi: "10.5281/zenodo.25525098"

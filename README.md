@@ -1,6 +1,24 @@
+# Vapor diffusion and replenishment after a blink
+
+Release v1.3.0 includes the computational project distributed as Supplement S2. It adds quasi-steady vapor diffusion, thickness feedback, 51 simulated trajectories and conductance scans. Center matching was unavailable at the largest gas depth over the sampled range. The model is not clinically calibrated. Install as below before running the commands. The last command audits the results and rebuilds Figure 3.
+
+~~~sh
+(cd results/vapor && shasum -a 256 -c manifest.sha256)
+python scripts/vapor.py 48 6 1 90
+python scripts/vapor.py 48 6 1 30
+python scripts/vapor.py 48 12 1 90
+python scripts/vapor.py 48 6 2 90
+python scripts/vapor.py 96 6 1 90
+python scripts/check_depth.py 48 12
+python scripts/check_depth.py 96 12
+python scripts/vapor_asset.py
+~~~
+
+The manuscript uses figure indices 1, 7, 8 and table indices 8, 9, 10. Other benchmark assets appear in S3. Output numbers below refer to the original release.
+
 # How blink closure and the spatial distribution of evaporation shape local tear film thinning
 
-[Release v1.2.0](https://doi.org/10.5281/zenodo.25525098) includes the full computational supplement. It extends [v1.1.0](https://doi.org/10.5281/zenodo.25523107) with matched-step comparisons, weaker evaporation, fast lid motion and a reversible exchange law. The original sealed failures are retained. The baseline solver and data are available at https://doi.org/10.5281/zenodo.25483813.
+[Release v1.2.0](https://doi.org/10.5281/zenodo.25525098) provides the prescribed-flux baseline. It extends [v1.1.0](https://doi.org/10.5281/zenodo.25523107) with matched-step comparisons, weaker evaporation, fast lid motion and a reversible exchange law. The original sealed failures are retained. The baseline solver and data are available at https://doi.org/10.5281/zenodo.25483813.
 
 ## Installation and verification
 
@@ -23,7 +41,7 @@ The grid switch uses 28 by 20 and 56 by 40 in live blink regression tests. The p
 
 ## Rebuild figures and tables
 
-From the project root with PYTHONPATH set as above, run these commands to regenerate all seven figures and ten tables. The baseline filenames keep their original indices. In manuscript order the figure file indices are 1, 7, 2, 3, 4, 5, 6. The table file indices are 8, 9, 1, 2, 3, 4, 5, 6, 7, 10. The new analysis also reproduces scale.csv. It uses the reported thickness and interblink interval from Sun et al. (https://doi.org/10.1167/iovs.67.5.22) solely for illustration.
+From the project root with PYTHONPATH set as above, run these commands to regenerate the original seven figures and ten tables. The baseline filenames keep their original indices. In manuscript order the figure file indices are 1, 7, 2, 3, 4, 5, 6. The table file indices are 8, 9, 1, 2, 3, 4, 5, 6, 7, 10. The new analysis also reproduces scale.csv. It uses the reported thickness and interblink interval from Sun et al. (https://doi.org/10.1167/iovs.67.5.22) solely for illustration.
 
 ~~~sh
 python scripts/build_revised_assets.py
