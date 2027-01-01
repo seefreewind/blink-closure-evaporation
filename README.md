@@ -1,6 +1,6 @@
 # Vapor diffusion and replenishment after a blink
 
-Release v1.3.0 includes the computational project distributed as Supplement S2. It adds quasi-steady vapor diffusion, thickness feedback, 51 simulated trajectories and conductance scans. Center matching was unavailable at the largest gas depth over the sampled range. The model is not clinically calibrated. Install as below before running the commands. The last command audits the results and rebuilds Figure 3.
+[Release v1.3.0](https://doi.org/10.5281/zenodo.25860528) includes the computational project distributed as Supplement S2. It adds quasi-steady vapor diffusion, thickness feedback, 51 simulated trajectories and conductance scans. Center matching was unavailable at the largest gas depth over the sampled range. The model is not clinically calibrated. Install as below before running the commands. The last command audits the results and rebuilds Figure 3.
 
 ~~~sh
 (cd results/vapor && shasum -a 256 -c manifest.sha256)
